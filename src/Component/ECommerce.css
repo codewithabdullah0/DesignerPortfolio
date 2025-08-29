@@ -1,0 +1,602 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+a{
+    text-decoration: none !important;
+    }
+    
+    
+    .ecom-banner-div11{
+    padding-top: 50px;
+    padding-bottom: 90px;
+    }
+    
+    .ecom-banner-text-div1 h1{
+    color: #000;
+    font-family: "Inter Tight";
+    font-size: 70px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 78px;
+    text-align: center;
+    }
+    
+    .ecom-banner-text-div1 h1 span{
+    color: #000;
+    font-family: "Instrument Serif";
+    font-size: 70px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 78px; /* 100% */
+    }
+    
+    .ecom-banner-text-div1 p{
+    color: #464646;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    margin-top: 26px;
+    }
+    
+    .ecom-banner-text-div2{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    margin-top: 22px;
+    }
+    
+    
+    .ecom-banner-text-div2 h6{
+    color: #464646;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 111.111% */
+    margin-bottom: 0px !important;
+    }
+
+    .ecom-book-call-web-design-btn a div{
+        color: #000;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 100% */
+        border-radius: 40px;
+    background: linear-gradient(180deg, #B6F66B 0%, #F2CA2E 100%);
+    box-shadow: 0px 6px 0px 0px #A58727;
+    display: inline-flex;
+    padding: 24px 40px;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    margin-top: 22px;
+    }
+    
+    
+    .ecom-banner-img-div{
+        margin-top: 70px;
+    }
+
+
+    .ecom-banner-cards-div1{
+margin-top: 90px;
+    }
+
+    .ecom-banner-cards-div22{
+        border-radius: 20px;
+        background: #FFF;
+        box-shadow: 0px 4px 44px 0px rgba(214, 214, 214, 0.25);
+        padding: 30px 35px;
+    }
+
+    .ecom-banner-cards-div22 div h5{
+        color: #000;
+        text-align: center;
+        font-family: "DM Sans";
+        font-size: 80px;
+        font-style: normal;
+        font-weight: 400;
+        margin-bottom: 2px !important;
+    }
+
+    .ecom-banner-cards-div22 div h2{
+        color: var(--Main-Black, #101117);
+        text-align: center;
+        font-family: "Inter Tight";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 34px; /* 130.769% */
+    }
+
+    .ecom-banner-cards-div22 div h6{
+        color: #464646;
+        text-align: center;
+        font-family: "DM Sans";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 22px; /* 137.5% */
+        margin-bottom: 5px !important;
+    }
+
+    .ecom-banner-cards-div22 div h6 span{
+font-weight: 700;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .ecom-help-div1{
+        padding-top: 95px;
+        padding-bottom: 80px;
+        background: #101118;
+    }
+
+    .ecom-help-text1-div1 h1{
+        color: #FFF;
+        font-family: "Inter Tight";
+        font-size: 70px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 70px;
+        text-align: center;
+    }
+
+    .ecom-help-text1-div1 h1 span{
+        color: #FFF;
+        font-family: "Instrument Serif";
+        font-size: 70px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 70px; /* 100% */
+    }
+
+    .ecom-help-text1-div1 p{
+        color: #D2D2D2;
+        text-align: center;
+        font-family: Manrope;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+    }
+
+    .ecom-help-text1-div1 p span{
+font-weight: 700 ;
+    }
+
+
+    .ecom-help-card-row-div1{
+margin-top: 60px;
+    }
+
+    .ecom-help-card-text-div1{
+
+    }
+
+    .ecom-help-card-text-div1 div h3{
+        color: #FFF;
+        text-align: center;
+        font-family: "Inter Tight";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 34px; /* 130.769% */
+        margin-top: 30px;
+    }
+
+    .ecom-help-card-text-div1 div h6{
+        color: #D2D2D2;
+        text-align: center;
+        font-family: "DM Sans";
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 21px; /* 128.571% */
+        margin-top: 5px;
+        padding: 0px 26px;
+    }
+
+    
+    .ecom-help-call-btn a div{
+        color: #000;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 100% */
+        border-radius: 40px;
+    background: linear-gradient(180deg, #B6F66B 0%, #F2CA2E 100%);
+    box-shadow: 0px 6px 0px 0px #A58727;
+    display: inline-flex;
+    padding: 24px 40px;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    margin-top: 74px;
+    }
+
+    .ecom-help-call-btn-text{
+        color: #D2D2D2;
+text-align: center;
+font-family: "Inter Tight";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 133.333% */
+margin-top: 20px;
+    }
+
+        .ecom-help-call-btn-text span{  
+font-weight: 700;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+.ecom-ready-sec-text-div h1{
+    color: #FFF;
+font-family: "Inter Tight";
+font-size: 70px;
+font-style: normal;
+font-weight: 600;
+line-height: 78px;
+    text-align: center;
+    margin-top: 64px;
+    }
+
+.ecom-ready-sec-text-div h1 span{
+    color: #FFF;
+text-align: center;
+font-family: "Instrument Serif";
+font-size: 70px;
+font-style: italic;
+font-weight: 400;
+line-height: 78px; /* 100% */
+}
+    
+
+    
+    .ecom-ready-sec-text-div p{
+        color: #D2D2D2;
+        text-align: center;
+        font-family: "Inter Tight";
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 24px; /* 133.333% */
+        margin-top: 30px;
+    }
+    
+    .ecom-ready-sec-text-div p span{
+        font-weight: 700;
+    }
+    
+  
+   
+    
+    
+    .ecom-ready-free-btn-12{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    }
+    
+    .ecom-ready-free-btn-12 a div{
+        color: #000;
+    text-align: center;
+    font-family: "DM Sans";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 20px; /* 100% */
+        border-radius: 40px;
+    background: linear-gradient(180deg, #B6F66B 0%, #F2CA2E 100%);
+    box-shadow: 0px 6px 0px 0px #A58727;
+    display: inline-flex;
+    padding: 22px 40px;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    margin-bottom: 10px;
+    
+    }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+@media only screen and (max-width: 576px) {
+
+      
+    .ecom-banner-div11{
+        padding-top: 30px;
+        padding-bottom: 60px;
+        }
+        
+        .ecom-banner-text-div1 h1{
+        font-size: 34px;
+        line-height: 40px;
+        text-align: center;
+        }
+        
+        .ecom-banner-text-div1 h1 span{
+        font-size: 34px;
+        line-height: 40px; /* 100% */
+        }
+        
+        .ecom-banner-text-div1 p{
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        margin-top: 20px;
+        }
+        
+        .ecom-banner-text-div2{
+        display: flex;
+        align-items: center;
+        column-gap: 10px;
+        margin-top: 20px;
+        }
+        
+        
+        .ecom-banner-text-div2 h6{
+        font-size: 18px;
+        line-height: 20px; /* 111.111% */
+        margin-bottom: 0px !important;
+        }
+    
+        .ecom-book-call-web-design-btn a div{
+        font-size: 16px;
+        line-height: 20px; /* 100% */
+        padding: 18px 40px;
+        width: 100%;
+        margin-top: 18px;
+        }
+        
+        
+        .ecom-banner-img-div{
+            margin-top: 40px;
+        }
+    
+    
+        .ecom-banner-cards-div1{
+    margin-top: 50px;
+    row-gap: 15px;
+    padding: 0px 10px;
+        }
+    
+        .ecom-banner-cards-div22{
+             padding: 24px 30px;
+        }
+    
+        .ecom-banner-cards-div22 div h5{
+            font-size: 60px;
+            margin-bottom: 2px !important;
+        }
+    
+        .ecom-banner-cards-div22 div h2{
+            font-size: 24px;
+            line-height: 32px; /* 130.769% */
+            margin-bottom: 5px !important;
+        }
+    
+        .ecom-banner-cards-div22 div h6{
+            font-size: 14px;
+            line-height: 20px; /* 137.5% */
+            margin-bottom: 5px !important;
+        }
+    
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+    .ecom-help-div1{
+        padding-top: 65px;
+        padding-bottom: 60px;
+        background: #101118;
+    }
+
+    .ecom-help-text1-div1 h1{
+        font-size: 42px;
+        line-height: 50px;
+        text-align: center;
+    }
+
+    .ecom-help-text1-div1 h1 span{
+        font-size: 42px;
+        line-height: 50px; /* 100% */
+    }
+
+    .ecom-help-text1-div1 p{
+        font-size: 16px;
+        line-height: 26px;
+        padding: 0px 20px;
+    }
+
+
+    .ecom-help-card-row-div1{
+margin-top: 40px;
+padding: 0px 20px;
+row-gap: 30px;
+    
+    }
+    .ecom-help-card-text-div1{
+        text-align: center;
+    }
+
+
+    .ecom-help-card-text-div1 img{
+        max-width: 100%;
+    }
+
+    .ecom-help-card-text-div1 div h3{
+        font-size: 20px;
+        line-height: 28px; /* 130.769% */
+        margin-top: 26px;
+    }
+
+    .ecom-help-card-text-div1 div h6{
+        
+        font-size: 14px;
+        line-height: 21px; /* 128.571% */
+        margin-top: 5px;
+        padding: 0px 20px;
+    }
+
+    .ecom-help-call-btn{
+padding: 0px 20px;
+    }
+    
+    .ecom-help-call-btn a div{
+    font-size: 16px;
+    line-height: 16px; /* 100% */
+    padding: 18px 30px;
+    width: 100%;
+    margin-top: 45px;
+    }
+
+    .ecom-help-call-btn-text{
+font-size: 16px;
+line-height: 23px; /* 133.333% */
+margin-top: 20px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+.ecom-ready-sec-text-div h1{
+   
+font-size: 42px;
+line-height: 50px;
+    margin-top: -25px;
+    }
+
+.ecom-ready-sec-text-div h1 span{
+   
+font-size: 42px;
+line-height: 50px; /* 100% */
+}
+    
+
+    
+    .ecom-ready-sec-text-div p{
+        
+        font-size: 16px;
+        line-height: 23px; /* 133.333% */
+        margin-top: 25px;
+        padding: 0px 15px;
+    }
+   
+    
+    
+    .ecom-ready-free-btn-12{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    }
+    
+    .ecom-ready-free-btn-12 a div{
+        
+    font-size: 16px;
+    line-height: 16px; /* 100% */
+    padding: 18px 40px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    
+    }
+    
+
+
+
+
+
+
+    
+
+}
